@@ -6,7 +6,7 @@
 /*   By: amwahab <amwahab@42.student.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/08/11 12:30:15 by amwahab           #+#    #+#             */
-/*   Updated: 2025/08/26 14:49:23 by amwahab          ###   ########.fr       */
+/*   Updated: 2025/08/28 15:41:35 by amwahab          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,6 +15,7 @@
 int	main(int argc, char **argv, char **envp)
 {
 	t_pipe	pipex;
+	//int	i;
 
 	// Parsing à faire : vérifier le nombre d'arguments
 	if (argc != 5)
@@ -26,7 +27,7 @@ int	main(int argc, char **argv, char **envp)
 	// Récupérer le chemin complet de la première commande
 	pipex.cmd_args1 = ft_split(argv[2], ' ');
 	pipex.path1 = ft_get_full_path(pipex.cmd_args1[0], envp);
-	printf("path1: %s\n", pipex.path1);
+	//printf("path1: %s\n", pipex.path1);
 	if (!pipex.path1)
 	{
 		perror(argv[2]);
@@ -35,8 +36,14 @@ int	main(int argc, char **argv, char **envp)
 
 	// Récupérer le chemin complet de la deuxième commande
 	pipex.cmd_args2 = ft_split(argv[3], ' ');
+	/*i = 0;
+	while(pipex.cmd_args2[i])
+	{
+		printf("pipex.cmd_args2: %s\n", pipex.cmd_args2[i]);
+		i++;
+	}*/
 	pipex.path2 = ft_get_full_path(pipex.cmd_args2[0], envp);
-	printf("path2: %s\n", pipex.path2);
+	//printf("path2: %s\n", pipex.path2);
 	if (!pipex.path2)
 	{
 		perror(argv[3]);

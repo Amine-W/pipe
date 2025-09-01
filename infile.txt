@@ -2,3 +2,8 @@
 another line
 42 again
 last line
+HELLO world
+42 42 42
+foo bar baz
+Line with UpperCase Letters
+repeated repeated repeated
